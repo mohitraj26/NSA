@@ -194,7 +194,7 @@ export default function AdmissionsPage() {
                     asChild
                   >
                     <a
-                      href="/"
+                      href="https://drive.google.com/file/d/1Lr7-dOF3Ss6_JSNgUjenBXFng7_zBVF2/view"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

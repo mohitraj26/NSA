@@ -74,90 +74,142 @@ export default function GalleryPage() {
 const photos = [
   {
     id: 1,
-    image: "/Gallery/DSC03035.webp",
+    image: "/Gallery/IMG_8947.webp",
   },
   {
     id: 2,
-    image: "/Gallery/DSC03094.webp",
+    image: "/Gallery/IMG_8989.webp",
   },
   {
     id: 3,
-    image: "/Gallery/DSC03096.webp",
+    image: "/Gallery/IMG_8996.webp",
   },
   {
     id: 4,
-    image: "/Gallery/DSC03109.webp",
+    image: "/Gallery/IMG_8998.webp",
   },
   {
     id: 5,
-    image: "/Gallery/DSC03119.webp",
+    image: "/Gallery/IMG_9018.webp",
   },
   {
     id: 6,
-    image: "/Gallery/DSC03121.webp",
+    image: "/Gallery/IMG_9078.webp",
   },
   {
     id: 7,
-    image: "/Gallery/DSC03129.webp",
+    image: "/Gallery/IMG_9094.webp",
   },
   {
     id: 8,
-    image: "/Gallery/DSC03131.jpg",
+    image: "/Gallery/IMG_9189.webp",
   },
   {
     id: 9,
-    image: "/Gallery/DSC03136.webp",
+    image: "/Gallery/IMG_9210.webp",
   },
   {
     id: 10,
-    image: "/Gallery/DSC03163.webp",
+    image: "/Gallery/IMG_9221.webp",
   },
   {
     id: 11,
-    image: "/Gallery/DSC03167.webp",
+    image: "/Gallery/IMG_9273.webp",
   },
   {
     id: 12,
-    image: "/Gallery/DSC03196.webp",
+    image: "/Gallery/IMG_9401.webp",
   },
   {
     id: 13,
-    image: "/Gallery/DSC03198.webp",
+    image: "/Gallery/IMG_89960.webp",
   },
   {
     id: 14,
-    image: "/Gallery/DSC03201.webp",
+    image: "/Gallery/DSC03035.webp",
   },
   {
     id: 15,
-    image: "/Gallery/Farewell.webp",
+    image: "/Gallery/DSC03094.webp",
   },
   {
     id: 16,
-    image: "/Gallery/Group 1.webp",
+    image: "/Gallery/DSC03096.webp",
   },
   {
     id: 17,
-    image: "/Gallery/Group 2.webp",
+    image: "/Gallery/DSC03109.webp",
   },
   {
     id: 18,
-    image: "/Gallery/Group Photo Annual Function.webp",
+    image: "/Gallery/DSC03119.webp",
   },
   {
     id: 19,
-    image: "/Gallery/Prize Distribution.webp",
+    image: "/Gallery/DSC03121.webp",
   },
   {
     id: 20,
-    image: "/Gallery/Women Empowerment.webp",
+    image: "/Gallery/DSC03129.webp",
   },
   {
     id: 21,
-    image: "/Gallery/Z50_1962.webp",
+    image: "/Gallery/DSC03131.jpg",
   },
   {
     id: 22,
+    image: "/Gallery/DSC03136.webp",
+  },
+  {
+    id: 23,
+    image: "/Gallery/DSC03163.webp",
+  },
+  {
+    id: 24,
+    image: "/Gallery/DSC03167.webp",
+  },
+  {
+    id: 25,
+    image: "/Gallery/DSC03196.webp",
+  },
+  {
+    id: 26,
+    image: "/Gallery/DSC03198.webp",
+  },
+  {
+    id: 27,
+    image: "/Gallery/DSC03201.webp",
+  },
+  {
+    id: 28,
+    image: "/Gallery/Farewell.webp",
+  },
+  {
+    id: 29,
+    image: "/Gallery/Group 1.webp",
+  },
+  {
+    id: 30,
+    image: "/Gallery/Group 2.webp",
+  },
+  {
+    id: 31,
+    image: "/Gallery/Group Photo Annual Function.webp",
+  },
+  {
+    id: 32,
+    image: "/Gallery/Prize Distribution.webp",
+  },
+  {
+    id: 33,
+    image: "/Gallery/Women Empowerment.webp",
+  },
+  {
+    id: 34,
+    image: "/Gallery/Z50_1962.webp",
+  },
+  {
+    id: 35,
     image: "/Gallery/Z50_2116.webp",
   },
 ];
@@ -186,6 +238,8 @@ const photos = [
                         alt="School Photo"
                         width={400}
                         height={300}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-48 sm:h-56 object-cover group-hover:scale-105 transition-transform duration-300"
                         draggable={false}
                         onContextMenu={(e) => e.preventDefault()}
@@ -209,6 +263,8 @@ const photos = [
                     alt="School Photo"
                     width={800}
                     height={600}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-auto rounded-lg"
                     draggable={false}
                     onContextMenu={(e) => e.preventDefault()}

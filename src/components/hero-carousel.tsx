@@ -29,6 +29,42 @@ export function HeroCarousel() {
       outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
     },
     {
+      image: "/Photos/2026 dainik jagran-1.webp",
+      buttonColor: "bg-white text-green-600 hover:bg-green-50",
+      outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
+    },
+    {
+      image: "/Photos/2026 dainik jagran-2.webp",
+      buttonColor: "bg-white text-green-600 hover:bg-green-50",
+      outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
+    },
+    {
+      image: "/Photos/2026 dainik jagran-3.webp",
+      buttonColor: "bg-white text-green-600 hover:bg-green-50",
+      outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
+    },
+    {
+      image: "/Photos/2026 -1.webp",
+      buttonColor: "bg-white text-green-600 hover:bg-green-50",
+      outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
+    },
+    {
+      image: "/Photos/2026 -2.webp",
+      buttonColor: "bg-white text-green-600 hover:bg-green-50",
+      outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
+    },
+    {
+      image: "/Photos/2026 -3.webp",
+      buttonColor: "bg-white text-green-600 hover:bg-green-50",
+      outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
+    },
+    {
+      image: "/Photos/2026 -4.webp",
+      buttonColor: "bg-white text-green-600 hover:bg-green-50",
+      outlineColor: "border-white text-white hover:bg-white hover:text-green-600",
+    },
+
+    {
       image: "/Photos/001 Icard (1)_page-000312.jpg",
       gradient: "from-purple-600 to-purple-800",
       buttonColor: "bg-white text-purple-600 hover:bg-purple-50",
