@@ -11,8 +11,8 @@ export default function EventsPage() {
     {
       id: 1,
       title: "Speech Competition",
-      date: "2025-08-15",
-      time: "6:30 AM - 11:00 AM",
+      date: "2027-01-26",
+      time: "9:00 AM - 11:00 AM",
       location: "Main Campus",
       category: "literary",
       description: "A platform for students to showcase their public speaking skills and express ideas on diverse topics.",
@@ -21,8 +21,8 @@ export default function EventsPage() {
     {
       id: 2,
       title: "Annual Function",
-      date: "2026-01-24",
-      time: "6:00 PM - 8:00 PM",
+      date: "2027-02-12",
+      time: "11:00 AM - 2:00 PM",
       location: "Main Campus",
       category: "cultural",
       description: "The school’s grand cultural celebration featuring performances, awards, and a showcase of student talent.",
@@ -31,7 +31,7 @@ export default function EventsPage() {
     {
       id: 3,
       title: "Parent-Teacher Conferences",
-      date: "2025-09-05",
+      date: "2027-03-27",
       time: "10:00 AM - 1:00 PM",
       location: "Main Campus",
       category: "academic",
@@ -41,7 +41,7 @@ export default function EventsPage() {
     {
       id: 4,
       title: "Rangoli Competition",
-      date: "2025-10-14",
+      date: "2027-10-25",
       time: "10:00 AM",
       location: "Main Campus",
       category: "arts",
@@ -51,7 +51,7 @@ export default function EventsPage() {
     {
       id: 5,
       title: "Children's Day",
-      date: "2025-11-14",
+      date: "2027-11-14",
       time: "8:00 AM - 2:00 PM",
       location: "Main Campus",
       category: "School Celebrations",
@@ -61,7 +61,7 @@ export default function EventsPage() {
     {
       id: 6,
       title: "Republic Day",
-      date: "2026-01-26",
+      date: "2027-01-26",
       time: "8:00 AM - 11:00 AM",
       location: "Main Campus",
       category: "National Festivals",
@@ -71,7 +71,7 @@ export default function EventsPage() {
     {
       id: 7,
       title: "Independence Day",
-      date: "2025-08-15",
+      date: "2027-08-15",
       time: "7:00 AM - 11:00 AM",
       location: "Main Campus",
       category: "National Festivals",
@@ -81,7 +81,7 @@ export default function EventsPage() {
     {
       id: 8,
       title: "Sarswati Puja",
-      date: "2026-01-23",
+      date: "2027-02-11",
       time: "10:00 AM - 2:00 PM",
       location: "Main Campus",
       category: "cultural",
