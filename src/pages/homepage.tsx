@@ -11,14 +11,14 @@ export default function HomePage() {
     {
       id: 1,
       title: "Admit Card Distribution for Upcoming Exams",
-      date: "2026-08-01",
+      date: "2027-03-01",
       excerpt: "Students are required to collect their admit cards from the school office before the examination dates. Please ensure you have your admit card to be eligible for entry.",
       category: "Examination",
     },
 {
   id: 2,
   title: "Upcoming Speech Competition Announcement",
-  date: "2026-08-15",
+  date: "2027-01-26",
   excerpt:
     "Students are invited to participate in the upcoming speech competition. Register your name at the office and prepare to showcase your speaking skills on stage.",
   category: "Co-Curricular",
@@ -27,7 +27,7 @@ export default function HomePage() {
   {
     id: 3,
     title: "Parent-Teacher Conference",
-    date: "2026-09-05",
+    date: "2027-03-27",
     excerpt: "Parent-Teacher conferences will be held on September 5th. Parents are requested to attend and discuss their child's progress with the teachers.",
     category: "Events",
   }
