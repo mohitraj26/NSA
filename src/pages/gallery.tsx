@@ -74,7 +74,7 @@ export default function GalleryPage() {
 const photos = [
   {
     id: 1,
-    image: "/Gallery/Red Thread Ceremony.tiff",
+    image: "/Gallery/IMG_8947.webp",
   },
   {
     id: 2,
